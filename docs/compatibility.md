@@ -24,7 +24,7 @@
 - 使用 `CloverEngine/` 存放本地资源。**本版已移除资源同步**，发布新模型和特效时需同时更新玩家端文件。
 - 生物、三维物品和 PNG 图标分别使用 `Mob.yml`、`Item.yml`、`ItemIcon.yml`，支持按目录拆分。[查看配置](configuration.md)
 - 提供 [MythicMobs 技能](mythicmobs.md)和 [Paper 物品 API](integration.md)。配套建模工具为 [CloverModel Studio 0.7.0](surfaces.md)，版本号独立。
-- [龙核性能对比](comparison.md)采用 1.0 狼场实测和最近一次 1.0 物品测试。旧版 0.8.0 的狼场录像仅作历史参考。
+- [性能测试与基准对比](comparison.md)采用 1.0 狼场实测和最近一次 1.0 物品测试。旧版 0.8.0 的狼场录像仅作历史参考。
 
 ## 从旧项目迁移
 

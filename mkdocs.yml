@@ -34,7 +34,7 @@ nav:
   - 曲面建模教程: surfaces.md
   - MythicMobs 技能: mythicmobs.md
   - 开发者 API: integration.md
-  - 龙核性能对比: comparison.md
+  - 性能测试与基准对比: comparison.md
   - 兼容版本与更新日志: compatibility.md
 not_in_nav: |
   /LICENSE.md
