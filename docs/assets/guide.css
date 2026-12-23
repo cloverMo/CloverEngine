@@ -77,3 +77,29 @@
     color: var(--md-default-fg-color--light);
   }
 }
+
+/* 首页的实机场景可以从封面或文字进入对应教程。 */
+.md-typeset .ce-scenes > ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .ce-scenes > ul > li {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  font-size: .9em;
+  line-height: 1.65;
+}
+.md-typeset .ce-scenes li > p { margin: 0 0 .4rem }
+.md-typeset .ce-scenes li > p:last-child { margin-top: auto; font-weight: 600 }
+.md-typeset .ce-scenes img { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: .55rem }
+.md-typeset .ce-scenes strong { font-size: 1.14em }
+@media (max-width: 38em) {
+  .md-typeset .ce-scenes > ul { grid-template-columns: 1fr; gap: 1.1rem }
+  .md-typeset .ce-scenes li > p:last-child { margin-bottom: 0 }
+}
