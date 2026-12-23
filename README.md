@@ -49,3 +49,17 @@
 密集场景下，四叶草跳过镜头外的模型，复用远景循环姿态并在条件允许时合并绘制。物品几何数据可以在背包、手持和展示框之间复用。狼场使用刚性骨骼模型，结果不代表曲面和动态网格的性能。
 
 本仓库提供运行包、制作工具和接入示例。青冥妖狼与对照中的武器仅用于展示，安装包不含这些测试素材或第三方游戏插件。维护者可参考 [MkDocs 本地预览与 Pages 发布说明](CONTRIBUTING.md)。
+
+## 赞助 / Sponsor
+
+<a href="https://www.apophiscode.com"><img src="https://www.apophiscode.com/brand/apophiscode-logo.png" alt="ApophisCode" height="48"></a>
+
+本项目的 AI 能力由 [ApophisCode](https://www.apophiscode.com) 种子计划赞助。ApophisCode 提供稳定的主流大模型 API 接入。
+
+This project is sponsored by the [ApophisCode](https://www.apophiscode.com) Seed Program.
+
+## 反馈与合作
+
+如果你有改进建议、发现了 Bug，或希望一起开发四叶草引擎，欢迎发邮件至 [lpc2990828162@163.com](mailto:lpc2990828162@163.com)。
+
+反馈 Bug 时，请尽量附上游戏、Mod 和插件版本、复现步骤，以及相关截图或日志片段。

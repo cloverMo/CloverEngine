@@ -57,3 +57,17 @@
 - 物品仍是原外观时，检查客户端日志的「收到物品映射」和「物品已就绪」，确认内部名大小写、资源路径和专属 NBT。旧物品需要手动补绑。
 
 升级旧项目请先阅读[迁移步骤](compatibility.md)。要添加自己的内容，继续看[服务端配置](configuration.md)、[生物与物品映射](models.md)和 [MythicMobs 技能](mythicmobs.md)。
+
+## 赞助 / Sponsor
+
+<a href="https://www.apophiscode.com"><img src="https://www.apophiscode.com/brand/apophiscode-logo.png" alt="ApophisCode" height="48"></a>
+
+本项目的 AI 能力由 [ApophisCode](https://www.apophiscode.com) 种子计划赞助。ApophisCode 提供稳定的主流大模型 API 接入。
+
+This project is sponsored by the [ApophisCode](https://www.apophiscode.com) Seed Program.
+
+## 反馈与合作
+
+如果你有改进建议、发现了 Bug，或希望一起开发四叶草引擎，欢迎发邮件至 [lpc2990828162@163.com](mailto:lpc2990828162@163.com)。
+
+反馈 Bug 时，请尽量附上游戏、Mod 和插件版本、复现步骤，以及相关截图或日志片段。

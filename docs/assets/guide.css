@@ -24,6 +24,7 @@
 .md-typeset table:not([class]) :is(th,td) { padding: .72em .9em }
 .md-typeset table:not([class]) td:first-child { min-width: 7em }
 .md-typeset img, .md-typeset video, .md-typeset pre > code { border-radius: .45rem }
+.md-typeset img[alt="ApophisCode"] { height: 48px; width: auto; object-fit: contain; border-radius: 0 }
 .md-typeset video { display: block; width: 100%; aspect-ratio: auto 16/9; background: #102432 }
 .md-typeset p:has(> a > strong:only-child) { display: flex; flex-wrap: wrap; gap: .6rem }
 .md-typeset a:has(> strong:only-child) {
