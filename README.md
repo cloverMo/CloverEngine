@@ -2,6 +2,8 @@
 
 为 Minecraft Java 版 1.12.2 制作带骨骼动画的生物、动态网格技能特效和自定义物品。服主用 YAML 绑定外观，模型作者可以在 Blockbench 编辑曲面权重和特效时间轴。
 
+> **注意事项**　四叶草引擎目前仅由作者本人测试，尚未投入大规模使用。**测试前请先备份原项目**，包括世界存档、插件配置和客户端资源。
+
 [**下载双端与示例**](downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) · [Forge Mod](downloads/1.0/CloverEngine-Forge-1.12.2.jar?raw=true) · [Paper 插件](downloads/1.0/CloverEngine-Paper-1.12.2.jar?raw=true) · [**下载建模插件与工程**](downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true) · [SHA-256](downloads/1.0/SHA256SUMS.txt)
 
 ![星潮鳐在游戏中展翼、蓄力和吐息的三个阶段](media/star-ray.png)

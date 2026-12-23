@@ -2,6 +2,8 @@
 
 **CloverEngine 1.0** 为 Minecraft Java 版 1.12.2 提供生物骨骼动画、曲面蒙皮、技能特效和物品外观。第一次搭服，下载双端包就能在游戏里看到星潮鳐展翼和吐息。
 
+> **注意事项**　四叶草引擎目前仅由作者本人测试，尚未投入大规模使用。**测试前请先备份原项目**，包括世界存档、插件配置和客户端资源。
+
 [**下载双端与示例**](../downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) [**下载建模插件**](../downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true)
 
 ![星潮鳐展翼、蓄力和释放冰霜吐息的游戏画面](../media/star-ray.png)
