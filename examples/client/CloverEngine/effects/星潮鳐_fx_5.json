@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "locator": "crest.prism",
+  "duration": 20,
+  "fadeIn": 0,
+  "fadeOut": 3,
+  "opacity": 1,
+  "type": "particles",
+  "count": 88,
+  "lifetime": 11,
+  "width": 0.24,
+  "velocity": [
+    0,
+    2,
+    -4
+  ],
+  "acceleration": [
+    0,
+    0,
+    0
+  ],
+  "gravity": 3,
+  "spread": 4,
+  "drag": 1,
+  "color": "#e0ffff",
+  "endColor": "#38cfff",
+  "blend": "additive",
+  "texture": "@/models/星潮鳐/textures/2.png"
+}

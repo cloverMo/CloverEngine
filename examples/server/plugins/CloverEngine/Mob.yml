@@ -1,0 +1,4 @@
+# CloverRay 是 MythicMobs 内部名。model 对应 models/ 下的一层目录名。
+CloverRay:
+  model: 星潮鳐
+  scale: 1.0

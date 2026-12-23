@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "type": "timeline",
+  "duration": 30,
+  "loops": 1,
+  "tracks": [
+    {
+      "start": 3,
+      "effect": "星潮鳐_fx_1",
+      "when": "true"
+    },
+    {
+      "start": 8,
+      "effect": "星潮鳐_fx_2",
+      "when": "true"
+    },
+    {
+      "start": 8,
+      "effect": "星潮鳐_fx_3",
+      "when": "true"
+    },
+    {
+      "start": 10,
+      "effect": "星潮鳐_fx_4",
+      "when": "true"
+    },
+    {
+      "start": 9,
+      "effect": "星潮鳐_fx_5",
+      "when": "true"
+    }
+  ]
+}

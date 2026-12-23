@@ -1,0 +1,15 @@
+# 先给客户端留出绑定和加载时间。此示例只播放动作与音效。
+CloverRipple:
+  Skills:
+  - delay 50
+  - ceanimation{action=fly} @self
+  - delay 22
+  - ceanimation{action=attack} @self
+  - delay 12
+  - sound{s=entity.player.attack.sweep;v=2;p=1.5} @self
+  - delay 23
+  - ceanimation{action=fly} @self
+  - delay 32
+  - ceanimation{action=attack} @self
+  - delay 12
+  - sound{s=entity.player.attack.sweep;v=2;p=1.2} @self

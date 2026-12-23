@@ -1,0 +1,31 @@
+# 本地运行环境及测试输出
+lab/
+build/
+dist/
+run/
+logs/
+captures/
+backups/
+*.log
+*.csv
+*.hprof
+*.wav
+hs_err_pid*
+*.class
+*.part
+__pycache__/
+node_modules/
+.vscode/
+.idea/
+.env
+*.key
+*.jks
+.DS_Store
+Thumbs.db
+
+# 只发布指定目录下的安装包和工具
+*.jar
+*.zip
+!downloads/1.0/*.jar
+!downloads/1.0/*.zip
+!studio/*.jar

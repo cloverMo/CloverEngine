@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "revision": "1",
+  "geometry": "model.geo.json",
+  "texture": "textures/0.png",
+  "scale": 3.4,
+  "radius": 5,
+  "animations": {
+    "animation.ray.idle": "animations/001.animation.json",
+    "animation.ray.fly": "animations/002.animation.json",
+    "animation.ray.attack": "animations/003.animation.json"
+  },
+  "states": {
+    "idle": "animation.ray.idle",
+    "fly": "animation.ray.fly",
+    "attack": "animation.ray.attack"
+  },
+  "events": {
+    "animation.ray.attack": [
+      {
+        "start": 0,
+        "effect": "星潮鳐_combo_3",
+        "when": "true"
+      }
+    ]
+  },
+  "materials": {},
+  "boneMaterials": {},
+  "skin": "textures/1.png",
+  "mesh": "meshes/skin.mesh.json"
+}

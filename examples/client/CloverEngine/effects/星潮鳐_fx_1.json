@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "type": "billboard",
+  "locator": "crest.prism",
+  "width": 1.6,
+  "height": 1.6,
+  "duration": 16,
+  "fadeIn": 8,
+  "fadeOut": 4,
+  "color": "#8cffff",
+  "blend": "additive",
+  "opacity": 1,
+  "texture": "@/models/星潮鳐/textures/2.png"
+}

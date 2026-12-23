@@ -1,0 +1,12 @@
+# 静止演示怪。出生后自动播放一次双段特效。
+CloverRay:
+  Type: HUSK
+  Display: '&b星潮鳐'
+  Health: 120
+  Options:
+    NoAI: true
+    Silent: true
+    Despawn: false
+    PreventOtherDrops: true
+  Skills:
+  - skill{s=CloverRipple} @self ~onSpawn

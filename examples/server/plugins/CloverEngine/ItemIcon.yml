@@ -1,0 +1,9 @@
+# texture 从 icon/ 起算。内部名不能与 Item 里的重复。
+TideGem:
+  texture: 材料/灵石.png
+TideSword:
+  texture: 武器/雷剑.png
+  held: true
+  scale: 1.25
+  center: false
+  offset: [0, 0, 0]

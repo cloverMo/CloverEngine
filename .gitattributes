@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jar binary
+*.zip binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.bbmodel binary
+*.js -text
+*.properties -text

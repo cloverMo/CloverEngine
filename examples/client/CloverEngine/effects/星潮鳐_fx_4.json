@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "locator": "crest.prism",
+  "duration": 18,
+  "fadeIn": 0,
+  "fadeOut": 3,
+  "opacity": 1,
+  "type": "dynamic_mesh",
+  "generator": "ice_breath",
+  "direction": [
+    0.4045084971874736,
+    -0.10452846326765346,
+    -0.908540960039796
+  ],
+  "length": 8,
+  "startRadius": 0.22,
+  "endRadius": 1.45,
+  "colors": [
+    "#f3fffc",
+    "#35f9e8",
+    "#3162ee"
+  ]
+}

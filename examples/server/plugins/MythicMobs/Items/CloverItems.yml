@@ -1,0 +1,9 @@
+TideCrystal:
+  Id: PRISMARINE_CRYSTALS
+  Display: '&b星潮方晶'
+TideGem:
+  Id: EMERALD
+  Display: '&a灵石'
+TideSword:
+  Id: IRON_SWORD
+  Display: '&b雷剑'

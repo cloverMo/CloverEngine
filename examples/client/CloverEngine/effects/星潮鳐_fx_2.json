@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "type": "trail",
+  "locator": "port.leader",
+  "end": "port.wake",
+  "width": 0.85,
+  "duration": 17,
+  "lifetime": 7,
+  "fadeIn": 1,
+  "fadeOut": 6,
+  "color": "#2fe6ee",
+  "blend": "additive",
+  "opacity": 0.42
+}

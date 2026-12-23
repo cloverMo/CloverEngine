@@ -1,0 +1,4 @@
+# 内部名对应该物品的 NBT。model 对应 items/ 下的一层目录名。
+TideCrystal:
+  model: tide_crystal
+  scale: 1.0
