@@ -90,3 +90,7 @@ This project is sponsored by the [ApophisCode](https://www.apophiscode.com) Seed
 如果你有改进建议、发现了 Bug，或希望一起开发四叶草引擎，欢迎发邮件至 [lpc2990828162@163.com](mailto:lpc2990828162@163.com)。
 
 反馈 Bug 时，请尽量附上游戏、Mod 和插件版本、复现步骤，以及相关截图或日志片段。
+
+## 侵权反馈
+
+如您认为本项目中的任何内容侵犯了您的合法权益，请发邮件至 [lpc2990828162@163.com](mailto:lpc2990828162@163.com?subject=%E5%9B%9B%E5%8F%B6%E8%8D%89%E5%BC%95%E6%93%8E%E4%BE%B5%E6%9D%83%E5%8F%8D%E9%A6%88) 联系作者申请删除。请注明相关页面链接或文件名，并简要说明情况。如经核实确有侵权，作者将尽快删除相关内容。
