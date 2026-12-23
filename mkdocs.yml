@@ -1,0 +1,65 @@
+site_name: 四叶草引擎
+site_description: CloverEngine 1.0 · Minecraft 1.12.2 生物模型、物品外观与动态网格技能特效
+use_directory_urls: true
+strict: true
+theme:
+  name: material
+  language: zh
+  font: false
+  logo: assets/clover.svg
+  favicon: assets/clover.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+nav:
+  - 快速开始与下载安装: index.md
+  - 服务端配置: configuration.md
+  - 生物模型与物品模型: models.md
+  - 曲面建模教程: surfaces.md
+  - MythicMobs 技能: mythicmobs.md
+  - 开发者 API: integration.md
+  - 龙核性能对比: comparison.md
+  - 兼容版本与更新日志: compatibility.md
+plugins:
+  - search:
+      jieba_dict_user: tools/terms.txt
+hooks:
+  - tools/pages.py
+watch:
+  - downloads
+  - media
+  - examples
+  - studio
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: 本节固定链接
+      slugify: !!python/name:markdown.extensions.toc.slugify_unicode
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.details
+  - admonition
+  - md_in_html
+extra_css:
+  - assets/guide.css
+extra_javascript:
+  - assets/guide.js

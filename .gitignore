@@ -29,3 +29,8 @@ Thumbs.db
 !downloads/1.0/*.jar
 !downloads/1.0/*.zip
 !studio/*.jar
+
+# 本地文档环境、缓存和静态站点
+/.venv/
+/.cache/
+/site/

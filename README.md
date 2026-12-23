@@ -1,23 +1,31 @@
 # 四叶草引擎 · CloverEngine 1.0
 
-让 Minecraft Java 版 1.12.2 的怪物拥有骨骼动画、曲面翼膜和技能特效，也能给物品绑定三维模型或 PNG 图标。服主用 YAML 配置，模型作者可以直接在 Blockbench 里调整权重和特效时间轴。
+为 Minecraft Java 版 1.12.2 制作带骨骼动画的生物、动态网格技能特效和自定义物品。服主用 YAML 绑定外观，模型作者可以在 Blockbench 编辑曲面权重和特效时间轴。
 
-[**下载双端与示例**](downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true)　·　[**下载 Blockbench 插件**](downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true)　·　[安装说明](examples/README.md)　·　[配置手册](docs/configuration.md)　·　[技能与 API](docs/integration.md)　·　[龙核对照录像](docs/comparison.md)
+[**下载双端与示例**](downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) · [Forge Mod](downloads/1.0/CloverEngine-Forge-1.12.2.jar?raw=true) · [Paper 插件](downloads/1.0/CloverEngine-Paper-1.12.2.jar?raw=true) · [**下载建模插件与工程**](downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true) · [SHA-256](downloads/1.0/SHA256SUMS.txt)
 
 ![星潮鳐在游戏中展翼、蓄力和吐息的三个阶段](media/star-ray.png)
 
-## 选择下载内容
+看星潮鳐蓄力时的翼尖。翼根贴着身体，翼尖向上卷，整片翼膜沿弧线弯曲，减少硬板拼接的折角。释放时，动态网格从额前挂点生成有粗细变化的冰霜吐息，粒子负责飞散的碎冰。即使关闭粒子，仍能看清吐息的主体。
 
-| 文件 | 适合谁 | 使用方法 |
-| --- | --- | --- |
-| [双端安装包与示例 · ZIP](downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) | 第一次搭服 | 包含以下两个 JAR、星潮鳐、三维方晶、两张物品图标和配套配置 |
-| [Forge 客户端 Mod · JAR](downloads/1.0/CloverEngine-Forge-1.12.2.jar?raw=true) | 玩家、整合包作者 | 放到游戏实例的 `mods/` |
-| [Paper 服务端插件 · JAR](downloads/1.0/CloverEngine-Paper-1.12.2.jar?raw=true) | 服主、插件开发者 | 放到服务器的 `plugins/` |
-| [CloverModel Studio 0.7.0 · ZIP](downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true) | 模型和特效作者 | 解压后加载 `clovermodel.js`，附 Java 校验工具和可编辑的星潮鳐工程 |
+[查看曲面和特效教程](docs/surfaces.md) · [两次施法的实机演示（Studio 0.7.0，旧版运行环境）](media/star-ray-studio-0.7.0.mp4?raw=true) · [星潮鳐工程](studio/星潮鳐.bbmodel?raw=true)
 
-[查看所有文件](downloads/1.0/) · [SHA-256 校验值](downloads/1.0/SHA256SUMS.txt)　若 GitHub 打开文件页，请点 **Download raw file** 保存。
+## 使用手册
+
+| 栏目 | 内容 |
+| --- | --- |
+| [快速开始与下载安装](docs/index.md) | 安装双端与示例，在游戏中预览星潮鳐和三种物品 |
+| [服务端配置](docs/configuration.md) | 配置文件、权限、重载与客户端画质 |
+| [生物模型与物品模型](docs/models.md) | `Mob.yml`、`Item.yml`、`ItemIcon.yml` 的字段与示例 |
+| [曲面建模教程](docs/surfaces.md) | 曲面翼膜、动态网格吐息、双挂点拖尾和特效时间轴 |
+| [MythicMobs 技能](docs/mythicmobs.md) | 通过怪物技能触发动作和特效 |
+| [开发者 API](docs/integration.md) | 在 Paper 插件中调用 `CloverEngineAPI.bindItem` |
+| [龙核性能对比](docs/comparison.md) | 玩家周围 200 格狼场、最新物品测试、逐轮数据和对照录像 |
+| [兼容版本与更新日志](docs/compatibility.md) | 测试环境、版本限制与升级步骤 |
 
 ## 第一次使用
+
+验证环境为 Windows、Java 8u201、Forge 14.23.5.2864、Paper 1.12.2 build 1620 和 MythicMobs 4.11.0。建模插件 CloverModel Studio 0.7.0 使用桌面版 Blockbench 5.2.4 验证。
 
 1. 分别安装 Forge Mod 与 Paper 插件。**本版只从客户端本地读取模型、贴图和特效。** 将 [examples/client/CloverEngine/](examples/client/CloverEngine/) 放进每位玩家的游戏实例，与 `mods/` 同级。
 2. 服务端合并 [CloverEngine 配置](examples/server/plugins/CloverEngine/)。需要怪物和物品自动绑定时，再安装 MythicMobs 并合并[示例模板](examples/server/plugins/MythicMobs/)。已有服务器请先备份。
@@ -38,38 +46,6 @@
 
 狼场的 200 只是初始半径内的数量。四叶草在计时窗口内绑定了全部 200 只，每帧实际绘制 68–71 只，每轮有 3 只追击玩家。物品场双方都装了 OptiFine G5。硬件为 i5-12400、UHD 730，分辨率 1280×720。计时与录像分场，结果只代表这些客户端负载，无法推算服务器 TPS 或其他设备的帧率。
 
-### 为什么在密集场景里更快
+密集场景下，四叶草跳过镜头外的模型，复用远景循环姿态并在条件允许时合并绘制。物品几何数据可以在背包、手持和展示框之间复用。狼场使用刚性骨骼模型，结果不代表曲面和动态网格的性能。
 
-- **怪物**　跳过镜头外的模型。同款远景怪物可以复用循环动作姿态，在条件一致时合并绘制，减少重复计算和向显卡提交的次数。
-- **物品**　首次使用时把模型或 PNG 轮廓处理成可重复绘制的几何数据。背包、手持和展示框再次用到同一资源时可以直接复用。单件简单图标的收益有限。
-
-### 曲面适合做什么
-
-看上图星潮鳐蓄力时的翼尖。翼根贴着身体，翼尖往上卷，中间的纹理沿弧线连续弯曲。相比用多块硬板拼接，这种做法更容易减轻折角和接缝，也适合披风、尾鳍和薄翼。作者可以调节控制点与细分密度，在轮廓平滑度和顶点开销之间取舍。狼场测的是刚性骨骼模型，曲面的优势主要体现在造型与变形效果上。
-
-[查看制作教程](studio/README.md) · [下载可编辑工程](studio/星潮鳐.bbmodel?raw=true) · [查看翼膜网格](examples/client/CloverEngine/models/星潮鳐/meshes/skin.mesh.json)
-
-![Blockbench 里的星潮鳐与五轨特效时间轴](media/studio.png)
-
-## 测试版本与兼容范围
-
-| 组件 | 已验证版本 | 适用范围 |
-| --- | --- | --- |
-| 运行环境 | Windows、Java 8u201 | 双端以 Java 8 构建 |
-| 客户端 | Minecraft Java 1.12.2、Forge 14.23.5.2864 | Mod 声明只接受 1.12.2。其他 Forge 构建未逐一验证 |
-| 服务端 | Paper 1.12.2 build 1620 | 使用 `v1_12_R1` 接口。其他服务端核心和游戏版本未验证 |
-| MythicMobs | 4.11.0 | 生物绑定、技能和自动物品绑定需要它。手动补绑及 Java 物品 API 可独立使用 |
-| OptiFine | 1.12.2 HD U G5 | 可选，验证时未开光影包。狼场未安装，物品场已安装 |
-| Blockbench | 桌面版 5.2.4 | 制作插件声明最低 5.2.0，导出 v1 资源。网页版未适配 |
-| DragonCore | 2.6.2.9 | 仅作为对照。四叶草独立运行，未验证两者同时接管同一物品或实体 |
-
-旧版 Paper 上的 MythicMobs 可能报告 `EntityTransformEvent` 监听器及 `KingsCrown` 示例材质警告。上述环境中已验证本页示例绑定、物品外观和动作，其他功能请先在测试服确认。
-
-## 开发与配置
-
-- [安装、升级和排错](examples/README.md)　核对目录、权限、命令和示例结果。
-- [配置手册](docs/configuration.md)　维护 `Mob.yml`、`Item.yml`、`ItemIcon.yml`，调整客户端画质。
-- [技能与 Java API](docs/integration.md)　从 MythicMobs 触发攻击和组合特效，在插件中调用 `CloverEngineAPI.bindItem`。
-- [Blockbench 制作教程](studio/README.md)　制作骨骼、曲面、蒙皮、挂点和特效轨道。
-
-本仓库提供运行包、制作工具和接入示例。青冥妖狼与对照中的武器仅用于展示，安装包不含这些测试素材或第三方游戏插件。
+本仓库提供运行包、制作工具和接入示例。青冥妖狼与对照中的武器仅用于展示，安装包不含这些测试素材或第三方游戏插件。维护者可参考 [MkDocs 本地预览与 Pages 发布说明](CONTRIBUTING.md)。
