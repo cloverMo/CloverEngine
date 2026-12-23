@@ -1,4 +1,4 @@
-4d0cc4f1ea657d15ea0d54086835d4dbf67b014ca60f3962b91f7c79c419ece2  CloverEngine-1.0-MC1.12.2.zip
+818affc75afafc04af35f6d46c1e7cdb6f51a7825cdc5bfaa4e4cc42a9c2aef5  CloverEngine-1.0-MC1.12.2.zip
 275fde9f674b5a1ad8a5d7d67e71aa097521fd34cd7d73ac2df0b3230eabb68f  CloverEngine-Forge-1.12.2.jar
 3b60afde0d5e22b16ed86d1545979ea47845230a66bd822c15f19ceb849dcd53  CloverEngine-Paper-1.12.2.jar
-43beeb0d1d07804a0f0fa02c4fa3a92a2480fac29ecacc4a4618958d08278c90  CloverModel-Studio-0.7.0.zip
+a697e0cd31dbb949fe141cc243dd8c7b99b86791b402c8507dc71692d77d9ea0  CloverModel-Studio-0.7.0.zip

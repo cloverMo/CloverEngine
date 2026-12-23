@@ -24,6 +24,11 @@ def on_config(config):
 
 
 def on_files(files, *, config):
+    # GitHub 和文档站共用仓库根目录的使用许可。
+    files.append(File(
+        "LICENSE.md", src_dir=str(ROOT), dest_dir=config.site_dir,
+        use_directory_urls=config.use_directory_urls,
+    ))
     for folder, extensions in ASSETS.items():
         for path in sorted((ROOT / folder).rglob("*")):
             if path.is_file() and path.suffix in extensions:
@@ -37,6 +42,6 @@ def on_files(files, *, config):
 def on_page_markdown(markdown, **kwargs):
     # Markdown 在 GitHub 里保留 ../ 和原文件下载链接，站内交给 MkDocs 计算相对 URL。
     return re.sub(
-        r"\]\(\.\./((?:downloads|examples|studio|media)/[^)?\n]+)(?:\?raw=true)?\)",
+        r"\]\(\.\./(LICENSE\.md|(?:downloads|examples|studio|media)/[^)?\n]+)(?:\?raw=true)?\)",
         r"](\1)", markdown,
     )

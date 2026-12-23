@@ -36,12 +36,15 @@ nav:
   - 开发者 API: integration.md
   - 龙核性能对比: comparison.md
   - 兼容版本与更新日志: compatibility.md
+not_in_nav: |
+  /LICENSE.md
 plugins:
   - search:
       jieba_dict_user: tools/terms.txt
 hooks:
   - tools/pages.py
 watch:
+  - LICENSE.md
   - downloads
   - media
   - examples

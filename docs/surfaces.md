@@ -4,6 +4,8 @@
 
 [**下载建模插件与工程**](../downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true) [**下载星潮鳐工程**](../studio/星潮鳐.bbmodel?raw=true)
 
+建模插件可免费使用。分发、转售或修改后发布需先取得授权，详见[四叶草引擎使用许可](../LICENSE.md)。
+
 [![星潮鳐在游戏里展开翼膜并施放冰霜吐息](../media/star-ray-breath.png)](../media/star-ray-studio-0.7.0.mp4?raw=true)
 
 [观看两次完整施法 · 8.65 秒](../media/star-ray-studio-0.7.0.mp4?raw=true)　录像来自 Studio 0.7.0 配套的 CloverModel 0.5.0 实机演示。相同格式的示例已在 CloverEngine 1.0 验证，下面使用 1.0 指令。

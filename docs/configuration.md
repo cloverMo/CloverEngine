@@ -27,7 +27,7 @@ debug: false
 
 ## 更新服务器映射与本地资源
 
-1. 每位玩家安装相同版本的客户端资源。可以随自己的客户端整合包提供，游戏目录下应直接出现 `CloverEngine/models/`、`CloverEngine/effects/`、`CloverEngine/items/`、`CloverEngine/icon/`。
+1. 每位玩家安装相同版本的客户端资源。可以随整合包提供自己创作且有权分发的资源。请让玩家从[下载页](index.md)获取 Mod 和示例包。将项目文件放入整合包分发前，须按[使用许可](../LICENSE.md)取得授权。游戏目录下应直接出现 `CloverEngine/models/`、`CloverEngine/effects/`、`CloverEngine/items/`、`CloverEngine/icon/`。
 2. 服务端只发送外观映射、动作和特效状态。资源文件由客户端本地读取。发布新资源时先更新玩家端文件，再更新服务端映射。
 3. 管理员用 `/ce server reload` 重载映射，用 `/ce server stats` 检查数量。重载会重建生物绑定，建议避开战斗。玩家用 `/ce reload` 重读本机文件。
 

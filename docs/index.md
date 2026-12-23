@@ -6,6 +6,8 @@
 
 [**下载双端与示例**](../downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) [**下载建模插件**](../downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true)
 
+**使用许可**　免费下载和使用，允许用于个人服务器和商业服务器。未经授权，禁止二次分发、转售或修改后发布。[查看完整许可](../LICENSE.md)
+
 ![星潮鳐展翼、蓄力和释放冰霜吐息的游戏画面](../media/star-ray.png)
 
 ## 选择下载内容

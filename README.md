@@ -6,6 +6,8 @@
 
 [**下载双端与示例**](downloads/1.0/CloverEngine-1.0-MC1.12.2.zip?raw=true) · [Forge Mod](downloads/1.0/CloverEngine-Forge-1.12.2.jar?raw=true) · [Paper 插件](downloads/1.0/CloverEngine-Paper-1.12.2.jar?raw=true) · [**下载建模插件与工程**](downloads/1.0/CloverModel-Studio-0.7.0.zip?raw=true) · [SHA-256](downloads/1.0/SHA256SUMS.txt)
 
+**使用许可**　免费下载和使用，允许用于个人服务器和商业服务器。未经授权，禁止二次分发、转售或修改后发布。[查看完整许可](LICENSE.md)
+
 ![星潮鳐在游戏中展翼、蓄力和吐息的三个阶段](media/star-ray.png)
 
 看星潮鳐蓄力时的翼尖。翼根贴着身体，翼尖向上卷，整片翼膜沿弧线弯曲，减少硬板拼接的折角。释放时，动态网格从额前挂点生成有粗细变化的冰霜吐息，粒子负责飞散的碎冰。即使关闭粒子，仍能看清吐息的主体。
