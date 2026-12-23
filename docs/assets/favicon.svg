@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">四叶草引擎</title>
+  <defs>
+    <path id="blade" d="M0-4C-9-13-27-20-27-36A14 14 0 0 1 0-42A14 14 0 0 1 27-36C27-20 9-13 0-4Z"
+          stroke="#07543c" stroke-width="5" stroke-linejoin="round" paint-order="stroke"/>
+  </defs>
+  <g transform="translate(61 59) rotate(-17) scale(1.015)">
+    <path d="M6 30 Q29 46 31 69" stroke="#064636" stroke-linecap="round" stroke-width="12" fill="none"/>
+    <path d="M6 30 Q29 46 31 69" stroke="#5ae187" stroke-linecap="round" stroke-width="8" fill="none"/>
+    <use href="#blade" fill="#98ed42"/>
+    <use href="#blade" fill="#4adb68" transform="rotate(90)"/>
+    <use href="#blade" fill="#1abc80" transform="rotate(180)"/>
+    <use href="#blade" fill="#4adb68" transform="rotate(270)"/>
+    <path fill="#ffe58a" stroke="#064636" stroke-width="4" d="M0-15 6-6 15 0 6 6 0 15-6 6-15 0-6-6Z"/>
+  </g>
+</svg>

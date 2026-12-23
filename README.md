@@ -1,4 +1,4 @@
-# 四叶草引擎 · CloverEngine 1.0
+# <img src="docs/assets/clover.svg" alt="" width="42" height="42"> 四叶草引擎 · CloverEngine 1.0
 
 为 Minecraft Java 版 1.12.2 制作带骨骼动画的生物、动态网格技能特效和自定义物品。服主用 YAML 绑定外观，模型作者可以在 Blockbench 编辑曲面权重和特效时间轴。
 

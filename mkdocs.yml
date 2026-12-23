@@ -7,7 +7,7 @@ theme:
   language: zh
   font: false
   logo: assets/clover.svg
-  favicon: assets/clover.svg
+  favicon: assets/favicon.svg
   palette:
     - scheme: default
       primary: custom
